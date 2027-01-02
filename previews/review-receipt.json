@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.3491555154323578,
+      0.9891245365142822,
+      0.21242275834083557
+    ],
+    "bounds_min": [
+      -0.3591698706150055,
+      -1.0009187459945679,
+      -0.2086145430803299
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.039337396621704,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.0050071775913238525,
+      -0.005897104740142822,
+      0.0019041076302528381
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 32,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT5",
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.039337396621704,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 79952,
+    "vertex_count": 59313,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1797504,
+    "path": "\\\\?\\C:\\github\\poiesis\\colonial-mounted-police-1838\\dist\\colonial-mounted-police-1838.10d",
+    "sha256": "9bb2c03c00ae57350f57e1717466829b096a717c0bfb0f7b17dcfbb7d2c0b80a"
+  },
+  "textures": {
+    "asset_key": "outputs/colonial-mounted-police-1838.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\colonial-mounted-police-1838\\dist\\colonial-mounted-police-1838.hmc",
+    "hmc_sha256": "6ccc811b3a401433d470642d3afe0b7322ba24114e1dd6f768ae087a89e34cc9",
+    "requested": 1,
+    "resident": 1
+  },
+  "views": [
+    {
+      "bytes": 700385,
+      "camera_distance_applied": 3.039337396621704,
+      "camera_distance_requested": 3.039337396621704,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.0050071775913238525,
+        -0.005897104740142822,
+        0.0019041076302528381
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 768,
+      "sha256": "202d9a749df6e0a245bfbe8cce0cc6df13fdbb3bbf377251f85355e51ea86327",
+      "width": 768
+    },
+    {
+      "bytes": 688648,
+      "camera_distance_applied": 3.039337396621704,
+      "camera_distance_requested": 3.039337396621704,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.0050071775913238525,
+        -0.005897104740142822,
+        0.0019041076302528381
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 768,
+      "sha256": "b6d3df5f1165e9ec015a2465b9a63918baa2016f61a979c3ba2e6e33b13d53af",
+      "width": 768
+    },
+    {
+      "bytes": 696162,
+      "camera_distance_applied": 3.039337396621704,
+      "camera_distance_requested": 3.039337396621704,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.0050071775913238525,
+        -0.005897104740142822,
+        0.0019041076302528381
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 768,
+      "sha256": "90887018664047b720a5442869a7ccf1aad556343ba15a4a25bfbd8d538e5d0b",
+      "width": 768
+    }
+  ]
+}
