@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1797504,
-    "path": "\\\\?\\C:\\github\\poiesis\\colonial-mounted-police-1838\\dist\\colonial-mounted-police-1838.10d",
+    "path": "colonial-mounted-police-1838/dist/colonial-mounted-police-1838.10d",
     "sha256": "9bb2c03c00ae57350f57e1717466829b096a717c0bfb0f7b17dcfbb7d2c0b80a"
   },
   "textures": {
     "asset_key": "outputs/colonial-mounted-police-1838.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\colonial-mounted-police-1838\\dist\\colonial-mounted-police-1838.hmc",
+    "hmc_path": "colonial-mounted-police-1838/dist/colonial-mounted-police-1838.hmc",
     "hmc_sha256": "6ccc811b3a401433d470642d3afe0b7322ba24114e1dd6f768ae087a89e34cc9",
     "requested": 1,
     "resident": 1
